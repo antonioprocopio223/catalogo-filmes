@@ -1,17 +1,170 @@
-body {
-    background-color: rgb(4, 4, 60);
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-.cabecalho{
-margin-bottom: 0px;
-display: flex;
-justify-content: space-around;
-align-items: center;
-border: 2px solid rgb(8, 5, 75);
-background-image: ur1(wp9212011.jpg);
-background-size: cover;
-background-position: 50% 75%;
 
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
 
+/* CABEÇALHO */
+.cabecalho {
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+    border-bottom: 3px solid #e50914;
+}
 
+.cabecalho-titulo {
+    color: #e50914;
+    font-size: 40px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
 
+.cabecalho-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* ÁREA PRINCIPAL */
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+/* CARDS DOS FILMES */
+.filme-1,
+.filme-2,
+.filme-3 {
+    background-color: #222;
+    width: 320px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.filme-1:hover,
+.filme-2:hover,
+.filme-3:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(229, 9, 20, 0.3);
+}
+
+/* TÍTULOS DOS FILMES */
+.filme-1 h2,
+.filme-2 h2,
+.filme-3 h2 {
+    color: #e50914;
+    font-size: 22px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+/* IMAGENS DOS FILMES */
+.imagem-filme-1,
+.imagem-filme-2,
+.imagem-filme-3 {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* SINOPSES */
+.sinopse-filme-1,
+.sinopse-filme-2,
+.sinopse-filme-3 {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #000;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 3px solid #e50914;
+}
+
+footer p {
+    color: #aaa;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* LOGOS DAS PLATAFORMAS */
+.imagem-logo-netflix,
+.imagem-logo-hbo,
+.imagem-logo-disney {
+    width: 80px;
+    height: 55px;
+    object-fit: contain;
+    margin: 10px 20px;
+    transition: transform 0.3s;
+}
+
+.imagem-logo-netflix:hover,
+.imagem-logo-hbo:hover,
+.imagem-logo-disney:hover {
+    transform: scale(1.2);
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+@media (max-width: 600px) {
+
+    .cabecalho {
+        padding: 15px 20px;
+    }
+
+    .cabecalho-titulo {
+        font-size: 28px;
+    }
+
+    .cabecalho-logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    main {
+        padding: 20px 10px;
+    }
+
+    .filme-1,
+    .filme-2,
+    .filme-3 {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .imagem-filme-1,
+    .imagem-filme-2,
+    .imagem-filme-3 {
+        height: 350px;
+    }
+
+    .imagem-logo-netflix,
+    .imagem-logo-hbo,
+    .imagem-logo-disney {
+        width: 65px;
+        margin: 8px;
+    }
 }
